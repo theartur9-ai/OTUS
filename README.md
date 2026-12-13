@@ -53,5 +53,6 @@
 <img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/7fbb9d6e-e5a3-4ab2-a121-f4d538d89c11" />
 
 8. Дообучение модели методом QLoRA.
-   
+ 1. Установка Usloth в контейнере Docker
+ 2.   
  
