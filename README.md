@@ -13,4 +13,6 @@
    Dify (в Docker)
 3. В Dify настроен чатфлоу "Phlebo Assistant 1.0"
    <img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/86657520-6d47-46de-a1b7-1dfd635ca1af" />
+   Настройки параметров
+   <img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/8534a07f-b3d8-427a-8266-07c655c66030" />
     
