@@ -1,1 +1,14 @@
 # OTUS
+1. Конфигурация компьютера:
+   Процессор (CPU): AMD Ryzen 7 5700G
+   Материнская плата: MSI MPG B550 GAMING PLUS
+   Видеокарта (GPU): NVIDIA GeForce RTX 3090 24GB
+   Оперативная память (RAM): 64 GB DDR4
+   Накопитель: 1 TB NVMe SSD
+   Система: Wibdows11
+
+2. Установлены приложения:
+   Ollama (с моделями qwen2.5:7b-instruct, qwen3:8b, bge-m3:latest, qwen3:4b, medgemma2:26b, mxbai-embed-large:latest, dengcao/Qwen3-Reranker-4B:Q8_0, gemma4:26b)
+   Docker
+   Dify (в Docker)
+   
