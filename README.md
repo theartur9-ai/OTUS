@@ -27,6 +27,7 @@
 
    Результаты:
    До реранкинга (results_before.json): recall_at_k: 0.975, mrr: 0.9375, ndcg_at_k: 0.9520069802712954, faithfulness: 0.8016369047619047
+
    После реранкинга (results_after.json): recall_at_k: 1.0, mrr: 0.9708333333333334, ndcg_at_k: 0.957522090731451,  faithfulness: 0.8079464285714287
 
    Оценка результатов:
