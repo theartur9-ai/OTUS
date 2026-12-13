@@ -56,5 +56,12 @@
  1. Установка Usloth в контейнере Docker
  2. Выбрана модель для обучения qwen2.5:7b-instruct ввиду ограничения памяти VRAM (24 ГБ)
  3. Для обучения использовался DataSet DataSet_QLoRA.txt (синтетический).
- 4. Скрипт build_dataset.py создал валидный датасет для обучения модели.  
+ 4. Скрипт build_dataset.py создал валидный датасет для обучения модели.
+ 5. С помощью скрипта train.py произведено дообучение модели:
+    <img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/3e58a0ed-388c-4215-a808-1696cbb925fc" />
+
+ 6. С помощью скрипта export_gguf.py выполнен экспорт адаптера в GGUF:
+    <img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/0e9cc801-1cfd-40d7-b002-24b51787d0a4" />
+
+  
  
