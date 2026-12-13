@@ -62,6 +62,6 @@
 
  6. С помощью скрипта export_gguf.py выполнен экспорт адаптера в GGUF:
     <img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/0e9cc801-1cfd-40d7-b002-24b51787d0a4" />
-
+ 7. Выполнен импорт файла qwen25-phleb-Q4_K_M.gguf в Ollama через Modelfile
   
  
