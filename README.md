@@ -15,4 +15,6 @@
    <img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/86657520-6d47-46de-a1b7-1dfd635ca1af" />
    Настройки параметров
    <img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/8534a07f-b3d8-427a-8266-07c655c66030" />
-    
+4. Произведена настройка моделей реранкинга  через сервер Infinity (запущен в контейнере Docker). Infinity интегрирован в Difyрез скрипт  rerank_proxy.py, который создает легкий прокси-сервер
+   <img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/2f50e5d9-2fbd-40fa-9077-c3fae8523d01" />
+  
