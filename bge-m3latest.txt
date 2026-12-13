@@ -1,0 +1,13 @@
+ Model
+    architecture        bert
+    parameters          566.70M
+    context length      8192
+    embedding length    1024
+    quantization        F16
+
+  Capabilities
+    embedding
+
+  License
+    MIT License
+    Copyright (c) [year] [fullname]
