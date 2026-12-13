@@ -11,4 +11,6 @@
    Ollama (с моделями qwen2.5:7b-instruct, qwen3:8b, bge-m3:latest, qwen3:4b, medgemma2:26b, mxbai-embed-large:latest, dengcao/Qwen3-Reranker-4B:Q8_0, gemma4:26b)
    Docker
    Dify (в Docker)
-   
+3. В Dify настроен чатфлоу "Phlebo Assistant 1.0"
+   <img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/86657520-6d47-46de-a1b7-1dfd635ca1af" />
+    
