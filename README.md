@@ -1,4 +1,4 @@
-# OTUS
+   # OTUS
 1. Конфигурация компьютера:
    Процессор (CPU): AMD Ryzen 7 5700G
    Материнская плата: MSI MPG B550 GAMING PLUS
@@ -8,7 +8,17 @@
    Система: Wibdows11
 
 2. Установлены приложения:
-   Ollama (с моделями qwen2.5:7b-instruct, qwen3:8b, bge-m3:latest, qwen3:4b, medgemma2:26b, mxbai-embed-large:latest, dengcao/Qwen3-Reranker-4B:Q8_0, gemma4:26b) ,
-   Docker,
+   Ollama (с моделями qwen2.5:7b-instruct, qwen3:8b, bge-m3:latest, qwen3:4b, medgemma2:26b, mxbai-embed-large:latest, dengcao/Qwen3-Reranker-4B:Q8_0, gemma4:26b)
+   Docker
    Dify (в Docker)
-   
+3. В Dify настроен чатфлоу "Phlebo Assistant 1.0"
+   <img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/86657520-6d47-46de-a1b7-1dfd635ca1af" />
+   Настройки параметров
+   <img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/8534a07f-b3d8-427a-8266-07c655c66030" />
+4. Произведена настройка моделей реранкинга  через сервер Infinity (запущен в контейнере Docker). Infinity интегрирован в Difyрез скрипт  rerank_proxy.py, который создает легкий прокси-сервер
+   <img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/2f50e5d9-2fbd-40fa-9077-c3fae8523d01" />
+5. Произведено сравнение результатов работы без реранкинга и с реранкингом.
+   Для оценки работы реранкинга в контейнере Docker настроен Deepeval - инструмент с открытым исходным кодом для оценки и тестирования качества работы больших языковых моделей.
+   В качестве модели-судьи использована Gemma 3:4В, т.к. oдна из caмыx сильныx мοделeй в своём весοвoм классе (4 миллиapдa пapaмeтpoв),‭ имеет высοкоe качество рассуждений.︃
+   Оценка проводилась на golden set gold_standard_40.txt, использовался скрипт evaluate_hit_testing_llm.py
+
